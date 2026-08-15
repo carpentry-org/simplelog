@@ -372,6 +372,9 @@ typedef void(*Fn__String_MUL__void)(String*);
 typedef String(*Fn__String_String)(String);
 
 // Depth 4
+typedef void(*Fn__String_int_String_MUL__int_void)(String, int, String*, int);
+
+// Depth 4
 typedef Char(*Fn___Char)();
 
 // Depth 4
@@ -1012,6 +1015,27 @@ typedef Uint8(*Fn__Long_Uint8)(Long);
 typedef String(*Fn__Opaque_MUL__String)(Opaque*);
 
 // Depth 104
+typedef String(*Fn__PatternMatchResult_MUL__String)(PatternMatchResult*);
+
+// Depth 104
+typedef Maybe__String(*Fn__PatternMatchResult_MUL__String_MUL__Maybe__String)(PatternMatchResult*, String*);
+
+// Depth 104
+typedef bool(*Fn__PatternMatchResult_MUL__bool)(PatternMatchResult*);
+
+// Depth 104
+typedef int(*Fn__PatternMatchResult_MUL__int)(PatternMatchResult*);
+
+// Depth 104
+typedef int*(*Fn__PatternMatchResult_MUL__int_MUL_)(PatternMatchResult*);
+
+// Depth 104
+typedef PatternMatchResult(*Fn__Pattern_MUL__String_MUL__PatternMatchResult)(Pattern*, String*);
+
+// Depth 104
+typedef PatternMatchResult(*Fn__Pattern_MUL__String_MUL__int_PatternMatchResult)(Pattern*, String*, int);
+
+// Depth 104
 typedef FILE*(*Fn__String_MUL__String_MUL__FILE_MUL_)(String*, String*);
 
 // Depth 104
@@ -1309,6 +1333,15 @@ struct Pair__Array__Uint64_int {
 };
 
 // Depth 107
+typedef int(*Fn__Array__PatternMatchResult_MUL__int)(Array__PatternMatchResult*);
+
+// Depth 107
+typedef PatternMatchResult*(*Fn__Array__PatternMatchResult_MUL__int_PatternMatchResult_MUL_)(Array__PatternMatchResult*, int);
+
+// Depth 107
+typedef Array__PatternMatchResult(*Fn__Array__PatternMatchResult_PatternMatchResult_Array__PatternMatchResult)(Array__PatternMatchResult, PatternMatchResult);
+
+// Depth 107
 typedef Array__Uint16(*Fn__Array__Uint16_MUL__Array__Uint16)(Array__Uint16*);
 
 // Depth 107
@@ -1363,6 +1396,12 @@ typedef Lambda(*Fn__Fn__ByteOrder_Array__uint8_t_MUL__Maybe__Uint32_MUL__ByteOrd
 typedef Lambda(*Fn__Fn__ByteOrder_Array__uint8_t_MUL__Maybe__Uint64_MUL__ByteOrder_Fn__Array__uint8_t_MUL__Result__Uint64_Array__uint8_t)(Lambda*, ByteOrder);
 
 // Depth 107
+typedef Array__String(*Fn__Fn__PatternMatchResult_MUL__String_MUL__Array__PatternMatchResult_MUL__Array__String)(Lambda*, Array__PatternMatchResult*);
+
+// Depth 107
+typedef Array__int(*Fn__Fn__PatternMatchResult_MUL__int_MUL__Array__PatternMatchResult_MUL__Array__int)(Lambda*, Array__PatternMatchResult*);
+
+// Depth 107
 typedef Array__Array__uint8_t(*Fn__Fn__Uint16_MUL__Array__uint8_t_MUL__Array__Uint16_MUL__Array__Array__uint8_t)(Lambda*, Array__Uint16*);
 
 // Depth 107
@@ -1379,6 +1418,9 @@ typedef Array__Array__uint8_t(*Fn__Fn__Uint64_MUL__Array__uint8_t_MUL__Array__Ui
 
 // Depth 107
 typedef Array__uint8_t(*Fn__Fn__Uint64_MUL__uint8_t_MUL__Array__Uint64_MUL__Array__uint8_t)(Lambda*, Array__Uint64*);
+
+// Depth 107
+typedef Array__PatternMatchResult(*Fn__Pattern_MUL__String_MUL__Array__PatternMatchResult)(Pattern*, String*);
 
 // Depth 107
 typedef Array__Uint16(*Fn__int_Array__Uint16)(int);
@@ -1608,49 +1650,10 @@ typedef int(*Fn__LambdaEnv_int_int)(LambdaEnv, int);
 typedef uint8_t(*Fn__LambdaEnv_uint8_t_uint8_t)(LambdaEnv, uint8_t);
 
 // Depth 505
-typedef String(*Fn__PatternMatchResult_MUL__String)(PatternMatchResult*);
-
-// Depth 505
-typedef Maybe__String(*Fn__PatternMatchResult_MUL__String_MUL__Maybe__String)(PatternMatchResult*, String*);
-
-// Depth 505
-typedef bool(*Fn__PatternMatchResult_MUL__bool)(PatternMatchResult*);
-
-// Depth 505
-typedef int(*Fn__PatternMatchResult_MUL__int)(PatternMatchResult*);
-
-// Depth 505
-typedef int*(*Fn__PatternMatchResult_MUL__int_MUL_)(PatternMatchResult*);
-
-// Depth 505
-typedef PatternMatchResult(*Fn__Pattern_MUL__String_MUL__PatternMatchResult)(Pattern*, String*);
-
-// Depth 505
-typedef PatternMatchResult(*Fn__Pattern_MUL__String_MUL__int_PatternMatchResult)(Pattern*, String*, int);
-
-// Depth 505
 typedef CChar*(*Fn__String_MUL__CChar_MUL_)(String*);
 
 // Depth 505
 typedef CChar*(*Fn__int_CChar_MUL_)(int);
-
-// Depth 508
-typedef int(*Fn__Array__PatternMatchResult_MUL__int)(Array__PatternMatchResult*);
-
-// Depth 508
-typedef PatternMatchResult*(*Fn__Array__PatternMatchResult_MUL__int_PatternMatchResult_MUL_)(Array__PatternMatchResult*, int);
-
-// Depth 508
-typedef Array__PatternMatchResult(*Fn__Array__PatternMatchResult_PatternMatchResult_Array__PatternMatchResult)(Array__PatternMatchResult, PatternMatchResult);
-
-// Depth 508
-typedef Array__String(*Fn__Fn__PatternMatchResult_MUL__String_MUL__Array__PatternMatchResult_MUL__Array__String)(Lambda*, Array__PatternMatchResult*);
-
-// Depth 508
-typedef Array__int(*Fn__Fn__PatternMatchResult_MUL__int_MUL__Array__PatternMatchResult_MUL__Array__int)(Lambda*, Array__PatternMatchResult*);
-
-// Depth 508
-typedef Array__PatternMatchResult(*Fn__Pattern_MUL__String_MUL__Array__PatternMatchResult)(Pattern*, String*);
 
 
 //Declarations:
@@ -1671,79 +1674,82 @@ bool _LT__EQ___int(int a, int b);
 bool _GT__EQ___int(int a, int b);
 
 // Depth 500
-Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint16_29_env_ty* Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint16_29_env_ty_copy(Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint16_29_env_ty* pRef);
+void* Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint16_29_env_ty_copy(void* pRef_raw);
 
 // Depth 500
-void Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint16_29_env_ty_delete(Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint16_29_env_ty* p);
+void Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint16_29_env_ty_delete(void* p_raw);
 
 // Depth 500
-Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint32_29_env_ty* Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint32_29_env_ty_copy(Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint32_29_env_ty* pRef);
+void* Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint32_29_env_ty_copy(void* pRef_raw);
 
 // Depth 500
-void Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint32_29_env_ty_delete(Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint32_29_env_ty* p);
+void Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint32_29_env_ty_delete(void* p_raw);
 
 // Depth 500
-Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint64_29_env_ty* Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint64_29_env_ty_copy(Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint64_29_env_ty* pRef);
+void* Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint64_29_env_ty_copy(void* pRef_raw);
 
 // Depth 500
-void Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint64_29_env_ty_delete(Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint64_29_env_ty* p);
+void Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint64_29_env_ty_delete(void* p_raw);
 
 // Depth 500
-Binary__Lambda_int16_MINUS_seq_MINUS__GT_bytes_16_env_ty* Binary__Lambda_int16_MINUS_seq_MINUS__GT_bytes_16_env_ty_copy(Binary__Lambda_int16_MINUS_seq_MINUS__GT_bytes_16_env_ty* pRef);
+void* Binary__Lambda_int16_MINUS_seq_MINUS__GT_bytes_16_env_ty_copy(void* pRef_raw);
 
 // Depth 500
-void Binary__Lambda_int16_MINUS_seq_MINUS__GT_bytes_16_env_ty_delete(Binary__Lambda_int16_MINUS_seq_MINUS__GT_bytes_16_env_ty* p);
+void Binary__Lambda_int16_MINUS_seq_MINUS__GT_bytes_16_env_ty_delete(void* p_raw);
 
 // Depth 500
-Binary__Lambda_int32_MINUS__GT_bytes_16_env_ty* Binary__Lambda_int32_MINUS__GT_bytes_16_env_ty_copy(Binary__Lambda_int32_MINUS__GT_bytes_16_env_ty* pRef);
+void* Binary__Lambda_int32_MINUS__GT_bytes_16_env_ty_copy(void* pRef_raw);
 
 // Depth 500
-void Binary__Lambda_int32_MINUS__GT_bytes_16_env_ty_delete(Binary__Lambda_int32_MINUS__GT_bytes_16_env_ty* p);
+void Binary__Lambda_int32_MINUS__GT_bytes_16_env_ty_delete(void* p_raw);
 
 // Depth 500
-Binary__Lambda_int32_MINUS_seq_MINUS__GT_bytes_16_env_ty* Binary__Lambda_int32_MINUS_seq_MINUS__GT_bytes_16_env_ty_copy(Binary__Lambda_int32_MINUS_seq_MINUS__GT_bytes_16_env_ty* pRef);
+void* Binary__Lambda_int32_MINUS_seq_MINUS__GT_bytes_16_env_ty_copy(void* pRef_raw);
 
 // Depth 500
-void Binary__Lambda_int32_MINUS_seq_MINUS__GT_bytes_16_env_ty_delete(Binary__Lambda_int32_MINUS_seq_MINUS__GT_bytes_16_env_ty* p);
+void Binary__Lambda_int32_MINUS_seq_MINUS__GT_bytes_16_env_ty_delete(void* p_raw);
 
 // Depth 500
-Binary__Lambda_int64_MINUS__GT_bytes_16_env_ty* Binary__Lambda_int64_MINUS__GT_bytes_16_env_ty_copy(Binary__Lambda_int64_MINUS__GT_bytes_16_env_ty* pRef);
+void* Binary__Lambda_int64_MINUS__GT_bytes_16_env_ty_copy(void* pRef_raw);
 
 // Depth 500
-void Binary__Lambda_int64_MINUS__GT_bytes_16_env_ty_delete(Binary__Lambda_int64_MINUS__GT_bytes_16_env_ty* p);
+void Binary__Lambda_int64_MINUS__GT_bytes_16_env_ty_delete(void* p_raw);
 
 // Depth 500
-Binary__Lambda_int64_MINUS_seq_MINUS__GT_bytes_16_env_ty* Binary__Lambda_int64_MINUS_seq_MINUS__GT_bytes_16_env_ty_copy(Binary__Lambda_int64_MINUS_seq_MINUS__GT_bytes_16_env_ty* pRef);
+void* Binary__Lambda_int64_MINUS_seq_MINUS__GT_bytes_16_env_ty_copy(void* pRef_raw);
 
 // Depth 500
-void Binary__Lambda_int64_MINUS_seq_MINUS__GT_bytes_16_env_ty_delete(Binary__Lambda_int64_MINUS_seq_MINUS__GT_bytes_16_env_ty* p);
+void Binary__Lambda_int64_MINUS_seq_MINUS__GT_bytes_16_env_ty_delete(void* p_raw);
 
 // Depth 500
-Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int16_MINUS_seq_19_env_ty* Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int16_MINUS_seq_19_env_ty_copy(Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int16_MINUS_seq_19_env_ty* pRef);
+void* Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int16_MINUS_seq_19_env_ty_copy(void* pRef_raw);
 
 // Depth 500
-void Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int16_MINUS_seq_19_env_ty_delete(Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int16_MINUS_seq_19_env_ty* p);
+void Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int16_MINUS_seq_19_env_ty_delete(void* p_raw);
 
 // Depth 500
-Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int32_MINUS_seq_19_env_ty* Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int32_MINUS_seq_19_env_ty_copy(Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int32_MINUS_seq_19_env_ty* pRef);
+void* Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int32_MINUS_seq_19_env_ty_copy(void* pRef_raw);
 
 // Depth 500
-void Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int32_MINUS_seq_19_env_ty_delete(Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int32_MINUS_seq_19_env_ty* p);
+void Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int32_MINUS_seq_19_env_ty_delete(void* p_raw);
 
 // Depth 500
-Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int64_MINUS_seq_19_env_ty* Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int64_MINUS_seq_19_env_ty_copy(Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int64_MINUS_seq_19_env_ty* pRef);
+void* Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int64_MINUS_seq_19_env_ty_copy(void* pRef_raw);
 
 // Depth 500
-void Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int64_MINUS_seq_19_env_ty_delete(Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int64_MINUS_seq_19_env_ty* p);
+void Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int64_MINUS_seq_19_env_ty_delete(void* p_raw);
 
 // Depth 500
-Pattern__Lambda_global_MINUS_match_MINUS_str_16_env_ty* Pattern__Lambda_global_MINUS_match_MINUS_str_16_env_ty_copy(Pattern__Lambda_global_MINUS_match_MINUS_str_16_env_ty* pRef);
+void* Pattern__Lambda_global_MINUS_match_MINUS_str_16_env_ty_copy(void* pRef_raw);
 
 // Depth 500
-void Pattern__Lambda_global_MINUS_match_MINUS_str_16_env_ty_delete(Pattern__Lambda_global_MINUS_match_MINUS_str_16_env_ty* p);
+void Pattern__Lambda_global_MINUS_match_MINUS_str_16_env_ty_delete(void* p_raw);
 
 // Depth 500
 int id__int(int x);
+
+// Depth 500
+int main(int argc, char** argv);
 
 // Depth 500
 int max__int(int a, int b);
@@ -2101,31 +2107,31 @@ Array__uint8_t Array_zero__uint8_t();
 // Depth 1000
 
 // Depth 500
-Result__Uint16_Array__uint8_t Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint16_29_env(Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint16_29_env_ty* _env, Array__uint8_t* bs);
+Result__Uint16_Array__uint8_t Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint16_29_env(void *_env_raw, Array__uint8_t* bs);
 
 // Depth 500
-Result__Uint32_Array__uint8_t Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint32_29_env(Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint32_29_env_ty* _env, Array__uint8_t* bs);
+Result__Uint32_Array__uint8_t Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint32_29_env(void *_env_raw, Array__uint8_t* bs);
 
 // Depth 500
-Result__Uint64_Array__uint8_t Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint64_29_env(Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint64_29_env_ty* _env, Array__uint8_t* bs);
+Result__Uint64_Array__uint8_t Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint64_29_env(void *_env_raw, Array__uint8_t* bs);
 
 // Depth 500
 String Binary__Lambda_bytes_MINUS__GT_hex_MINUS_string_14_env(uint8_t* b);
 
 // Depth 500
-Array__uint8_t Binary__Lambda_int16_MINUS_seq_MINUS__GT_bytes_16_env(Binary__Lambda_int16_MINUS_seq_MINUS__GT_bytes_16_env_ty* _env, Uint16* i);
+Array__uint8_t Binary__Lambda_int16_MINUS_seq_MINUS__GT_bytes_16_env(void *_env_raw, Uint16* i);
 
 // Depth 500
-Uint32 Binary__Lambda_int32_MINUS__GT_bytes_16_env(Binary__Lambda_int32_MINUS__GT_bytes_16_env_ty* _env, Long lng);
+Uint32 Binary__Lambda_int32_MINUS__GT_bytes_16_env(void *_env_raw, Long lng);
 
 // Depth 500
-Array__uint8_t Binary__Lambda_int32_MINUS_seq_MINUS__GT_bytes_16_env(Binary__Lambda_int32_MINUS_seq_MINUS__GT_bytes_16_env_ty* _env, Uint32* i);
+Array__uint8_t Binary__Lambda_int32_MINUS_seq_MINUS__GT_bytes_16_env(void *_env_raw, Uint32* i);
 
 // Depth 500
-Uint64 Binary__Lambda_int64_MINUS__GT_bytes_16_env(Binary__Lambda_int64_MINUS__GT_bytes_16_env_ty* _env, Long lng);
+Uint64 Binary__Lambda_int64_MINUS__GT_bytes_16_env(void *_env_raw, Long lng);
 
 // Depth 500
-Array__uint8_t Binary__Lambda_int64_MINUS_seq_MINUS__GT_bytes_16_env(Binary__Lambda_int64_MINUS_seq_MINUS__GT_bytes_16_env_ty* _env, Uint64* i);
+Array__uint8_t Binary__Lambda_int64_MINUS_seq_MINUS__GT_bytes_16_env(void *_env_raw, Uint64* i);
 
 // Depth 500
 int Binary__Lambda_remaining_MINUS_bytes_16_env(int x, int* y);
@@ -2140,13 +2146,13 @@ int Binary__Lambda_remaining_MINUS_bytes__Uint32_uint8_t_16_env(int x, int* y);
 int Binary__Lambda_remaining_MINUS_bytes__Uint64_uint8_t_16_env(int x, int* y);
 
 // Depth 500
-Uint16 Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int16_MINUS_seq_19_env(Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int16_MINUS_seq_19_env_ty* _env, Array__uint8_t* b);
+Uint16 Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int16_MINUS_seq_19_env(void *_env_raw, Array__uint8_t* b);
 
 // Depth 500
-Uint32 Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int32_MINUS_seq_19_env(Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int32_MINUS_seq_19_env_ty* _env, Array__uint8_t* b);
+Uint32 Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int32_MINUS_seq_19_env(void *_env_raw, Array__uint8_t* b);
 
 // Depth 500
-Uint64 Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int64_MINUS_seq_19_env(Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int64_MINUS_seq_19_env_ty* _env, Array__uint8_t* b);
+Uint64 Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int64_MINUS_seq_19_env(void *_env_raw, Array__uint8_t* b);
 
 // Depth 500
 Lambda Binary_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint16(Lambda* f, ByteOrder order);
@@ -2867,6 +2873,9 @@ int Log_WARN;
 void Log__Lambda_NAKED_LAMBDA_14_env(LogRecord* r);
 
 // Depth 500
+bool Log_enabled_QMARK_(int lvl);
+
+// Depth 500
 Lambda Log_log_MINUS_;
 
 // Depth 500
@@ -3171,7 +3180,7 @@ Pair__Array__Uint64_int Pair_init__Array__Uint64_int(Array__Uint64 a, int b);
 int Pattern__Lambda_find_MINUS_all_15_env(PatternMatchResult* m);
 
 // Depth 500
-String Pattern__Lambda_global_MINUS_match_MINUS_str_16_env(Pattern__Lambda_global_MINUS_match_MINUS_str_16_env_ty* _env, PatternMatchResult* m);
+String Pattern__Lambda_global_MINUS_match_MINUS_str_16_env(void *_env_raw, PatternMatchResult* m);
 
 // Depth 500
 Maybe__String Pattern_extract(PatternMatchResult* match_MINUS_res, String* data);
@@ -5368,7 +5377,8 @@ Array__uint8_t Array_zero__uint8_t() {
     return _3;
 }
 
-Result__Uint16_Array__uint8_t Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint16_29_env(Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint16_29_env_ty* _env, Array__uint8_t* bs) {
+Result__Uint16_Array__uint8_t Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint16_29_env(void *_env_raw, Array__uint8_t* bs) {
+    Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint16_29_env_ty* _env = _env_raw;
     Maybe__Uint16 _14 = (*_env->f).env ? ((Maybe__Uint16(*)(LambdaEnv, ByteOrder, Array__uint8_t*))(*_env->f).callback)((*_env->f).env, _env->order, bs) : ((Maybe__Uint16(*)(ByteOrder, Array__uint8_t*))(*_env->f).callback)(_env->order, bs);
     Result__Uint16_Array__uint8_t _28;
     if(_14._tag == Maybe__Uint16_Nothing_tag) {
@@ -5389,7 +5399,8 @@ Result__Uint16_Array__uint8_t Binary__Lambda_byte_MINUS_converter__ByteOrder_Arr
     return _28;
 }
 
-Result__Uint32_Array__uint8_t Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint32_29_env(Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint32_29_env_ty* _env, Array__uint8_t* bs) {
+Result__Uint32_Array__uint8_t Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint32_29_env(void *_env_raw, Array__uint8_t* bs) {
+    Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint32_29_env_ty* _env = _env_raw;
     Maybe__Uint32 _14 = (*_env->f).env ? ((Maybe__Uint32(*)(LambdaEnv, ByteOrder, Array__uint8_t*))(*_env->f).callback)((*_env->f).env, _env->order, bs) : ((Maybe__Uint32(*)(ByteOrder, Array__uint8_t*))(*_env->f).callback)(_env->order, bs);
     Result__Uint32_Array__uint8_t _28;
     if(_14._tag == Maybe__Uint32_Nothing_tag) {
@@ -5410,7 +5421,8 @@ Result__Uint32_Array__uint8_t Binary__Lambda_byte_MINUS_converter__ByteOrder_Arr
     return _28;
 }
 
-Result__Uint64_Array__uint8_t Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint64_29_env(Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint64_29_env_ty* _env, Array__uint8_t* bs) {
+Result__Uint64_Array__uint8_t Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint64_29_env(void *_env_raw, Array__uint8_t* bs) {
+    Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint64_29_env_ty* _env = _env_raw;
     Maybe__Uint64 _14 = (*_env->f).env ? ((Maybe__Uint64(*)(LambdaEnv, ByteOrder, Array__uint8_t*))(*_env->f).callback)((*_env->f).env, _env->order, bs) : ((Maybe__Uint64(*)(ByteOrder, Array__uint8_t*))(*_env->f).callback)(_env->order, bs);
     Result__Uint64_Array__uint8_t _28;
     if(_14._tag == Maybe__Uint64_Nothing_tag) {
@@ -5437,31 +5449,36 @@ String Binary__Lambda_bytes_MINUS__GT_hex_MINUS_string_14_env(uint8_t* b) {
     return _13;
 }
 
-Array__uint8_t Binary__Lambda_int16_MINUS_seq_MINUS__GT_bytes_16_env(Binary__Lambda_int16_MINUS_seq_MINUS__GT_bytes_16_env_ty* _env, Uint16* i) {
+Array__uint8_t Binary__Lambda_int16_MINUS_seq_MINUS__GT_bytes_16_env(void *_env_raw, Uint16* i) {
+    Binary__Lambda_int16_MINUS_seq_MINUS__GT_bytes_16_env_ty* _env = _env_raw;
     Uint16 _14 = Uint16_copy(i);
     Array__uint8_t _15 = Binary_int16_MINUS__GT_bytes(_env->order, _14);
     return _15;
 }
 
-Uint32 Binary__Lambda_int32_MINUS__GT_bytes_16_env(Binary__Lambda_int32_MINUS__GT_bytes_16_env_ty* _env, Long lng) {
+Uint32 Binary__Lambda_int32_MINUS__GT_bytes_16_env(void *_env_raw, Long lng) {
+    Binary__Lambda_int32_MINUS__GT_bytes_16_env_ty* _env = _env_raw;
     Uint32 _14 = Uint32_from_MINUS_long(lng);
     Uint32 _15 = Uint32_bit_MINUS_shift_MINUS_right(_env->i, _14);
     return _15;
 }
 
-Array__uint8_t Binary__Lambda_int32_MINUS_seq_MINUS__GT_bytes_16_env(Binary__Lambda_int32_MINUS_seq_MINUS__GT_bytes_16_env_ty* _env, Uint32* i) {
+Array__uint8_t Binary__Lambda_int32_MINUS_seq_MINUS__GT_bytes_16_env(void *_env_raw, Uint32* i) {
+    Binary__Lambda_int32_MINUS_seq_MINUS__GT_bytes_16_env_ty* _env = _env_raw;
     Uint32 _14 = Uint32_copy(i);
     Array__uint8_t _15 = Binary_int32_MINUS__GT_bytes(_env->order, _14);
     return _15;
 }
 
-Uint64 Binary__Lambda_int64_MINUS__GT_bytes_16_env(Binary__Lambda_int64_MINUS__GT_bytes_16_env_ty* _env, Long lng) {
+Uint64 Binary__Lambda_int64_MINUS__GT_bytes_16_env(void *_env_raw, Long lng) {
+    Binary__Lambda_int64_MINUS__GT_bytes_16_env_ty* _env = _env_raw;
     Uint64 _14 = Uint64_from_MINUS_long(lng);
     Uint64 _15 = Uint64_bit_MINUS_shift_MINUS_right(_env->i, _14);
     return _15;
 }
 
-Array__uint8_t Binary__Lambda_int64_MINUS_seq_MINUS__GT_bytes_16_env(Binary__Lambda_int64_MINUS_seq_MINUS__GT_bytes_16_env_ty* _env, Uint64* i) {
+Array__uint8_t Binary__Lambda_int64_MINUS_seq_MINUS__GT_bytes_16_env(void *_env_raw, Uint64* i) {
+    Binary__Lambda_int64_MINUS_seq_MINUS__GT_bytes_16_env_ty* _env = _env_raw;
     Uint64 _14 = Uint64_copy(i);
     Array__uint8_t _15 = Binary_int64_MINUS__GT_bytes(_env->order, _14);
     return _15;
@@ -5491,17 +5508,20 @@ int Binary__Lambda_remaining_MINUS_bytes__Uint64_uint8_t_16_env(int x, int* y) {
     return _15;
 }
 
-Uint16 Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int16_MINUS_seq_19_env(Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int16_MINUS_seq_19_env_ty* _env, Array__uint8_t* b) {
+Uint16 Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int16_MINUS_seq_19_env(void *_env_raw, Array__uint8_t* b) {
+    Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int16_MINUS_seq_19_env_ty* _env = _env_raw;
     Uint16 _18 = Binary_unsafe_MINUS_bytes_MINUS__GT_int16(_env->order, b);
     return _18;
 }
 
-Uint32 Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int32_MINUS_seq_19_env(Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int32_MINUS_seq_19_env_ty* _env, Array__uint8_t* b) {
+Uint32 Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int32_MINUS_seq_19_env(void *_env_raw, Array__uint8_t* b) {
+    Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int32_MINUS_seq_19_env_ty* _env = _env_raw;
     Uint32 _18 = Binary_unsafe_MINUS_bytes_MINUS__GT_int32(_env->order, b);
     return _18;
 }
 
-Uint64 Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int64_MINUS_seq_19_env(Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int64_MINUS_seq_19_env_ty* _env, Array__uint8_t* b) {
+Uint64 Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int64_MINUS_seq_19_env(void *_env_raw, Array__uint8_t* b) {
+    Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int64_MINUS_seq_19_env_ty* _env = _env_raw;
     Uint64 _18 = Binary_unsafe_MINUS_bytes_MINUS__GT_int64(_env->order, b);
     return _18;
 }
@@ -7293,130 +7313,152 @@ Uint64 Binary_unwrap_MINUS_success__Uint64_Array__uint8_t(Result__Uint64_Array__
     return _8;
 }
 
-Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint16_29_env_ty* Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint16_29_env_ty_copy(Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint16_29_env_ty* pRef) {
+void* Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint16_29_env_ty_copy(void* pRef_raw) {
+    Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint16_29_env_ty* pRef = pRef_raw;
     Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint16_29_env_ty* copy = CARP_MALLOC(sizeof(*pRef));
     *copy = *pRef;
-    /* Ignore non-managed member 'f' : (Ref (Fn [ByteOrder, (Ref (Array Byte) <c>)] (Maybe Uint16) <StaticLifetime>) <StaticLifetime>) */
+    /* Ignore non-managed member 'f' : (Ref (Fn [ByteOrder, (Ref (Array Byte) c)] (Maybe Uint16)) StaticLifetime) */
     /* Ignore non-managed member 'order' : ByteOrder */
     return copy;
 }
 
-void Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint16_29_env_ty_delete(Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint16_29_env_ty* p) {
-    /* Ignore non-managed member 'f' : (Ref (Fn [ByteOrder, (Ref (Array Byte) <c>)] (Maybe Uint16) <StaticLifetime>) <StaticLifetime>) */
+void Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint16_29_env_ty_delete(void* p_raw) {
+    Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint16_29_env_ty* p = p_raw;
+    /* Ignore non-managed member 'f' : (Ref (Fn [ByteOrder, (Ref (Array Byte) c)] (Maybe Uint16)) StaticLifetime) */
     /* Ignore non-managed member 'order' : ByteOrder */
 }
 
-Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint32_29_env_ty* Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint32_29_env_ty_copy(Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint32_29_env_ty* pRef) {
+void* Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint32_29_env_ty_copy(void* pRef_raw) {
+    Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint32_29_env_ty* pRef = pRef_raw;
     Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint32_29_env_ty* copy = CARP_MALLOC(sizeof(*pRef));
     *copy = *pRef;
-    /* Ignore non-managed member 'f' : (Ref (Fn [ByteOrder, (Ref (Array Byte) <c>)] (Maybe Uint32) <StaticLifetime>) <StaticLifetime>) */
+    /* Ignore non-managed member 'f' : (Ref (Fn [ByteOrder, (Ref (Array Byte) c)] (Maybe Uint32)) StaticLifetime) */
     /* Ignore non-managed member 'order' : ByteOrder */
     return copy;
 }
 
-void Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint32_29_env_ty_delete(Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint32_29_env_ty* p) {
-    /* Ignore non-managed member 'f' : (Ref (Fn [ByteOrder, (Ref (Array Byte) <c>)] (Maybe Uint32) <StaticLifetime>) <StaticLifetime>) */
+void Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint32_29_env_ty_delete(void* p_raw) {
+    Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint32_29_env_ty* p = p_raw;
+    /* Ignore non-managed member 'f' : (Ref (Fn [ByteOrder, (Ref (Array Byte) c)] (Maybe Uint32)) StaticLifetime) */
     /* Ignore non-managed member 'order' : ByteOrder */
 }
 
-Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint64_29_env_ty* Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint64_29_env_ty_copy(Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint64_29_env_ty* pRef) {
+void* Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint64_29_env_ty_copy(void* pRef_raw) {
+    Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint64_29_env_ty* pRef = pRef_raw;
     Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint64_29_env_ty* copy = CARP_MALLOC(sizeof(*pRef));
     *copy = *pRef;
-    /* Ignore non-managed member 'f' : (Ref (Fn [ByteOrder, (Ref (Array Byte) <c>)] (Maybe Uint64) <StaticLifetime>) <StaticLifetime>) */
+    /* Ignore non-managed member 'f' : (Ref (Fn [ByteOrder, (Ref (Array Byte) c)] (Maybe Uint64)) StaticLifetime) */
     /* Ignore non-managed member 'order' : ByteOrder */
     return copy;
 }
 
-void Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint64_29_env_ty_delete(Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint64_29_env_ty* p) {
-    /* Ignore non-managed member 'f' : (Ref (Fn [ByteOrder, (Ref (Array Byte) <c>)] (Maybe Uint64) <StaticLifetime>) <StaticLifetime>) */
+void Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint64_29_env_ty_delete(void* p_raw) {
+    Binary__Lambda_byte_MINUS_converter__ByteOrder_Array__uint8_t_Uint64_29_env_ty* p = p_raw;
+    /* Ignore non-managed member 'f' : (Ref (Fn [ByteOrder, (Ref (Array Byte) c)] (Maybe Uint64)) StaticLifetime) */
     /* Ignore non-managed member 'order' : ByteOrder */
 }
 
-Binary__Lambda_int16_MINUS_seq_MINUS__GT_bytes_16_env_ty* Binary__Lambda_int16_MINUS_seq_MINUS__GT_bytes_16_env_ty_copy(Binary__Lambda_int16_MINUS_seq_MINUS__GT_bytes_16_env_ty* pRef) {
+void* Binary__Lambda_int16_MINUS_seq_MINUS__GT_bytes_16_env_ty_copy(void* pRef_raw) {
+    Binary__Lambda_int16_MINUS_seq_MINUS__GT_bytes_16_env_ty* pRef = pRef_raw;
     Binary__Lambda_int16_MINUS_seq_MINUS__GT_bytes_16_env_ty* copy = CARP_MALLOC(sizeof(*pRef));
     *copy = *pRef;
     /* Ignore non-managed member 'order' : ByteOrder */
     return copy;
 }
 
-void Binary__Lambda_int16_MINUS_seq_MINUS__GT_bytes_16_env_ty_delete(Binary__Lambda_int16_MINUS_seq_MINUS__GT_bytes_16_env_ty* p) {
+void Binary__Lambda_int16_MINUS_seq_MINUS__GT_bytes_16_env_ty_delete(void* p_raw) {
+    Binary__Lambda_int16_MINUS_seq_MINUS__GT_bytes_16_env_ty* p = p_raw;
     /* Ignore non-managed member 'order' : ByteOrder */
 }
 
-Binary__Lambda_int32_MINUS__GT_bytes_16_env_ty* Binary__Lambda_int32_MINUS__GT_bytes_16_env_ty_copy(Binary__Lambda_int32_MINUS__GT_bytes_16_env_ty* pRef) {
+void* Binary__Lambda_int32_MINUS__GT_bytes_16_env_ty_copy(void* pRef_raw) {
+    Binary__Lambda_int32_MINUS__GT_bytes_16_env_ty* pRef = pRef_raw;
     Binary__Lambda_int32_MINUS__GT_bytes_16_env_ty* copy = CARP_MALLOC(sizeof(*pRef));
     *copy = *pRef;
     /* Ignore non-managed member 'i' : Uint32 */
     return copy;
 }
 
-void Binary__Lambda_int32_MINUS__GT_bytes_16_env_ty_delete(Binary__Lambda_int32_MINUS__GT_bytes_16_env_ty* p) {
+void Binary__Lambda_int32_MINUS__GT_bytes_16_env_ty_delete(void* p_raw) {
+    Binary__Lambda_int32_MINUS__GT_bytes_16_env_ty* p = p_raw;
     /* Ignore non-managed member 'i' : Uint32 */
 }
 
-Binary__Lambda_int32_MINUS_seq_MINUS__GT_bytes_16_env_ty* Binary__Lambda_int32_MINUS_seq_MINUS__GT_bytes_16_env_ty_copy(Binary__Lambda_int32_MINUS_seq_MINUS__GT_bytes_16_env_ty* pRef) {
+void* Binary__Lambda_int32_MINUS_seq_MINUS__GT_bytes_16_env_ty_copy(void* pRef_raw) {
+    Binary__Lambda_int32_MINUS_seq_MINUS__GT_bytes_16_env_ty* pRef = pRef_raw;
     Binary__Lambda_int32_MINUS_seq_MINUS__GT_bytes_16_env_ty* copy = CARP_MALLOC(sizeof(*pRef));
     *copy = *pRef;
     /* Ignore non-managed member 'order' : ByteOrder */
     return copy;
 }
 
-void Binary__Lambda_int32_MINUS_seq_MINUS__GT_bytes_16_env_ty_delete(Binary__Lambda_int32_MINUS_seq_MINUS__GT_bytes_16_env_ty* p) {
+void Binary__Lambda_int32_MINUS_seq_MINUS__GT_bytes_16_env_ty_delete(void* p_raw) {
+    Binary__Lambda_int32_MINUS_seq_MINUS__GT_bytes_16_env_ty* p = p_raw;
     /* Ignore non-managed member 'order' : ByteOrder */
 }
 
-Binary__Lambda_int64_MINUS__GT_bytes_16_env_ty* Binary__Lambda_int64_MINUS__GT_bytes_16_env_ty_copy(Binary__Lambda_int64_MINUS__GT_bytes_16_env_ty* pRef) {
+void* Binary__Lambda_int64_MINUS__GT_bytes_16_env_ty_copy(void* pRef_raw) {
+    Binary__Lambda_int64_MINUS__GT_bytes_16_env_ty* pRef = pRef_raw;
     Binary__Lambda_int64_MINUS__GT_bytes_16_env_ty* copy = CARP_MALLOC(sizeof(*pRef));
     *copy = *pRef;
     /* Ignore non-managed member 'i' : Uint64 */
     return copy;
 }
 
-void Binary__Lambda_int64_MINUS__GT_bytes_16_env_ty_delete(Binary__Lambda_int64_MINUS__GT_bytes_16_env_ty* p) {
+void Binary__Lambda_int64_MINUS__GT_bytes_16_env_ty_delete(void* p_raw) {
+    Binary__Lambda_int64_MINUS__GT_bytes_16_env_ty* p = p_raw;
     /* Ignore non-managed member 'i' : Uint64 */
 }
 
-Binary__Lambda_int64_MINUS_seq_MINUS__GT_bytes_16_env_ty* Binary__Lambda_int64_MINUS_seq_MINUS__GT_bytes_16_env_ty_copy(Binary__Lambda_int64_MINUS_seq_MINUS__GT_bytes_16_env_ty* pRef) {
+void* Binary__Lambda_int64_MINUS_seq_MINUS__GT_bytes_16_env_ty_copy(void* pRef_raw) {
+    Binary__Lambda_int64_MINUS_seq_MINUS__GT_bytes_16_env_ty* pRef = pRef_raw;
     Binary__Lambda_int64_MINUS_seq_MINUS__GT_bytes_16_env_ty* copy = CARP_MALLOC(sizeof(*pRef));
     *copy = *pRef;
     /* Ignore non-managed member 'order' : ByteOrder */
     return copy;
 }
 
-void Binary__Lambda_int64_MINUS_seq_MINUS__GT_bytes_16_env_ty_delete(Binary__Lambda_int64_MINUS_seq_MINUS__GT_bytes_16_env_ty* p) {
+void Binary__Lambda_int64_MINUS_seq_MINUS__GT_bytes_16_env_ty_delete(void* p_raw) {
+    Binary__Lambda_int64_MINUS_seq_MINUS__GT_bytes_16_env_ty* p = p_raw;
     /* Ignore non-managed member 'order' : ByteOrder */
 }
 
-Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int16_MINUS_seq_19_env_ty* Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int16_MINUS_seq_19_env_ty_copy(Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int16_MINUS_seq_19_env_ty* pRef) {
+void* Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int16_MINUS_seq_19_env_ty_copy(void* pRef_raw) {
+    Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int16_MINUS_seq_19_env_ty* pRef = pRef_raw;
     Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int16_MINUS_seq_19_env_ty* copy = CARP_MALLOC(sizeof(*pRef));
     *copy = *pRef;
     /* Ignore non-managed member 'order' : ByteOrder */
     return copy;
 }
 
-void Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int16_MINUS_seq_19_env_ty_delete(Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int16_MINUS_seq_19_env_ty* p) {
+void Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int16_MINUS_seq_19_env_ty_delete(void* p_raw) {
+    Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int16_MINUS_seq_19_env_ty* p = p_raw;
     /* Ignore non-managed member 'order' : ByteOrder */
 }
 
-Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int32_MINUS_seq_19_env_ty* Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int32_MINUS_seq_19_env_ty_copy(Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int32_MINUS_seq_19_env_ty* pRef) {
+void* Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int32_MINUS_seq_19_env_ty_copy(void* pRef_raw) {
+    Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int32_MINUS_seq_19_env_ty* pRef = pRef_raw;
     Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int32_MINUS_seq_19_env_ty* copy = CARP_MALLOC(sizeof(*pRef));
     *copy = *pRef;
     /* Ignore non-managed member 'order' : ByteOrder */
     return copy;
 }
 
-void Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int32_MINUS_seq_19_env_ty_delete(Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int32_MINUS_seq_19_env_ty* p) {
+void Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int32_MINUS_seq_19_env_ty_delete(void* p_raw) {
+    Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int32_MINUS_seq_19_env_ty* p = p_raw;
     /* Ignore non-managed member 'order' : ByteOrder */
 }
 
-Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int64_MINUS_seq_19_env_ty* Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int64_MINUS_seq_19_env_ty_copy(Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int64_MINUS_seq_19_env_ty* pRef) {
+void* Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int64_MINUS_seq_19_env_ty_copy(void* pRef_raw) {
+    Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int64_MINUS_seq_19_env_ty* pRef = pRef_raw;
     Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int64_MINUS_seq_19_env_ty* copy = CARP_MALLOC(sizeof(*pRef));
     *copy = *pRef;
     /* Ignore non-managed member 'order' : ByteOrder */
     return copy;
 }
 
-void Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int64_MINUS_seq_19_env_ty_delete(Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int64_MINUS_seq_19_env_ty* p) {
+void Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int64_MINUS_seq_19_env_ty_delete(void* p_raw) {
+    Binary__Lambda_unsafe_MINUS_bytes_MINUS__GT_int64_MINUS_seq_19_env_ty* p = p_raw;
     /* Ignore non-managed member 'order' : ByteOrder */
 }
 
@@ -9252,14 +9294,19 @@ void Log__Lambda_NAKED_LAMBDA_14_env(LogRecord* r) {
     /* () */
 }
 
+bool Log_enabled_QMARK_(int lvl) {
+    bool _7 = _LT__EQ___int(lvl, Log_LEVEL);
+    return _7;
+}
+
 void Log_priv_MINUS_log(String msg, int lvl, String* file, int line) {
-    bool _11 = _LT__EQ___int(lvl, Log_LEVEL);
-    if (_11) {
-        String _20 = String_copy(file);
-        LogRecord _22 = LogRecord_init(lvl, msg, _20, line);
-        LogRecord* _23 = &_22; // ref
-        Log_log_MINUS_.env ? ((void(*)(LambdaEnv, LogRecord*))Log_log_MINUS_.callback)(Log_log_MINUS_.env, _23) : ((void(*)(LogRecord*))Log_log_MINUS_.callback)(_23);
-        LogRecord_delete(_22);
+    bool _10 = Log_enabled_QMARK_(lvl);
+    if (_10) {
+        String _19 = String_copy(file);
+        LogRecord _21 = LogRecord_init(lvl, msg, _19, line);
+        LogRecord* _22 = &_21; // ref
+        Log_log_MINUS_.env ? ((void(*)(LambdaEnv, LogRecord*))Log_log_MINUS_.callback)(Log_log_MINUS_.env, _22) : ((void(*)(LogRecord*))Log_log_MINUS_.callback)(_22);
+        LogRecord_delete(_21);
     } else {
         /* () */
         String_delete(msg);
@@ -10204,7 +10251,8 @@ int Pattern__Lambda_find_MINUS_all_15_env(PatternMatchResult* m) {
     return _14;
 }
 
-String Pattern__Lambda_global_MINUS_match_MINUS_str_16_env(Pattern__Lambda_global_MINUS_match_MINUS_str_16_env_ty* _env, PatternMatchResult* m) {
+String Pattern__Lambda_global_MINUS_match_MINUS_str_16_env(void *_env_raw, PatternMatchResult* m) {
+    Pattern__Lambda_global_MINUS_match_MINUS_str_16_env_ty* _env = _env_raw;
     Maybe__String _14 = Pattern_extract(m, _env->data);
     String _15 = Maybe_unsafe_MINUS_from__String(_14);
     return _15;
@@ -10491,15 +10539,17 @@ Array__String Pattern_split(Pattern* p, String* s) {
     return _180;
 }
 
-Pattern__Lambda_global_MINUS_match_MINUS_str_16_env_ty* Pattern__Lambda_global_MINUS_match_MINUS_str_16_env_ty_copy(Pattern__Lambda_global_MINUS_match_MINUS_str_16_env_ty* pRef) {
+void* Pattern__Lambda_global_MINUS_match_MINUS_str_16_env_ty_copy(void* pRef_raw) {
+    Pattern__Lambda_global_MINUS_match_MINUS_str_16_env_ty* pRef = pRef_raw;
     Pattern__Lambda_global_MINUS_match_MINUS_str_16_env_ty* copy = CARP_MALLOC(sizeof(*pRef));
     *copy = *pRef;
-    /* Ignore non-managed member 'data' : (Ref String <r19>) */
+    /* Ignore non-managed member 'data' : (Ref String r19) */
     return copy;
 }
 
-void Pattern__Lambda_global_MINUS_match_MINUS_str_16_env_ty_delete(Pattern__Lambda_global_MINUS_match_MINUS_str_16_env_ty* p) {
-    /* Ignore non-managed member 'data' : (Ref String <r19>) */
+void Pattern__Lambda_global_MINUS_match_MINUS_str_16_env_ty_delete(void* p_raw) {
+    Pattern__Lambda_global_MINUS_match_MINUS_str_16_env_ty* p = p_raw;
+    /* Ignore non-managed member 'data' : (Ref String r19) */
 }
 
  bool Pointer_eq__CChar(CChar *p1, CChar *p2) { return p1 == p2; }
@@ -12010,6 +12060,23 @@ bool UnitRef__EQ_() {
 
 int id__int(int x) {
     return x;
+}
+
+int main(int argc, char** argv) {
+    carp_init_globals(argc, argv);
+    SimpleLog_install(Log_INFO);
+    bool _10 = Log_enabled_QMARK_(Log_INFO);
+    if (_10) {
+        static String _14 = "hello from smoke";
+        String *_14_ref = &_14;
+        String _15 = String_copy(_14_ref);
+        static String _17 = "/Users/veitheller/Documents/Code/Github/carp/carpentry-org/simplelog/sl_smoke.carp";
+        String *_17_ref = &_17;
+        Log_priv_MINUS_log(_15, Log_INFO, _17_ref, 5);
+    } else {
+        /* () */
+    }
+    return 0;
 }
 
 int max__int(int a, int b) {
